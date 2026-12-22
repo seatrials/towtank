@@ -1,0 +1,57 @@
+name: ILCA 7
+category: benchmark
+architecture: monohull
+description: Single-handed Olympic planing dinghy (benchmark calibration craft).
+hull_mass_kg: 59.0
+crew_mass_kg: 80.0
+ballast_kg: 0.0
+lwl_m: 3.81
+beam_wl_m: 1.18
+beam_overall_m: 1.39
+n_hulls: 1
+wetted_area_m2: 3.1
+can_plane: true
+gm_m: 0.45
+crew_lever_m: 1.12
+max_heel_deg: 25.0
+cg_y_windward_m: 0.0
+shunting: false
+one_tack_only: false
+min_twa_deg: 35.0
+rig_type: soft_sail
+sail_area_m2: 7.06
+rig_span_m: 5.15
+rig_ce_z_m: 2.75
+rig_y_leeward_m: 0.0
+rig_tc: 0.1
+deck_seal: 1.02
+box_gap_ratio: 0.25
+cant_min_deg: 0.0
+cant_max_deg: 0.0
+tether_length_m: 0.0
+tether_attach_z_m: 0.4
+kite_elev_min_deg: 15.0
+kite_elev_max_deg: 45.0
+can_foil: false
+foil_type: subcavitating
+foil_area_m2: 0.28
+foil_span_m: 0.82
+foil_tc: 0.09
+foil_y_leeward_m: 0.0
+foil_submergence_min_m: 0.45
+foil_submergence_max_m: 0.45
+ride_height_max_m: 0.85
+piercing_strut_area_m2: 0.0
+rudder_area_m2: 0.14
+rudder_span_m: 0.55
+force_aligned: false
+windward_foil_pull_n: 0.0
+max_aero_load_n: 1800.0
+cda_hull_m2: 0.18
+cda_crew_m2: 0.28
+cda_beams_m2: 0.04
+notes:
+  reference_speeds_14kt:
+    upwind_kt: 5.2
+    reach_kt: 7.5
+    broad_kt: 8.6

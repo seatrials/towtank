@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "towtank"
+dynamic = ["version"]
+description = "First-principles virtual towing tank, 3D aero-hydro-structural VPP, and evolutionary naval-architecture lab for maximum-performance sailboats"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+figures = ["matplotlib>=3.7", "pillow>=10.0"]
+dev = ["pytest>=7.0", "matplotlib>=3.7", "pillow>=10.0"]
+seastate = ["seastate @ git+https://github.com/seatrials/seastate"]
+
+[project.scripts]
+towtank = "towtank.cli:main"
+
+[tool.setuptools.dynamic]
+version = { attr = "towtank.__version__" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
