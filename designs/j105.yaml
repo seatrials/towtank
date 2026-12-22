@@ -1,0 +1,57 @@
+name: J/105
+category: benchmark
+architecture: monohull
+description: 10.5 m one-design displacement keelboat (benchmark calibration craft).
+hull_mass_kg: 3520.0
+crew_mass_kg: 450.0
+ballast_kg: 1540.0
+lwl_m: 8.99
+beam_wl_m: 2.65
+beam_overall_m: 3.35
+n_hulls: 1
+wetted_area_m2: 21.5
+can_plane: false
+gm_m: 1.18
+crew_lever_m: 1.55
+max_heel_deg: 32.0
+cg_y_windward_m: 0.0
+shunting: false
+one_tack_only: false
+min_twa_deg: 34.0
+rig_type: soft_sail
+sail_area_m2: 61.0
+rig_span_m: 13.5
+rig_ce_z_m: 6.4
+rig_y_leeward_m: 0.0
+rig_tc: 0.1
+deck_seal: 1.08
+box_gap_ratio: 0.25
+cant_min_deg: 0.0
+cant_max_deg: 0.0
+tether_length_m: 0.0
+tether_attach_z_m: 0.4
+kite_elev_min_deg: 15.0
+kite_elev_max_deg: 45.0
+can_foil: false
+foil_type: subcavitating
+foil_area_m2: 2.2
+foil_span_m: 1.68
+foil_tc: 0.11
+foil_y_leeward_m: 0.0
+foil_submergence_min_m: 1.1
+foil_submergence_max_m: 1.1
+ride_height_max_m: 0.85
+piercing_strut_area_m2: 0.0
+rudder_area_m2: 0.68
+rudder_span_m: 1.45
+force_aligned: false
+windward_foil_pull_n: 0.0
+max_aero_load_n: 28000.0
+cda_hull_m2: 1.45
+cda_crew_m2: 0.55
+cda_beams_m2: 0.25
+notes:
+  reference_speeds_14kt:
+    upwind_kt: 6.6
+    reach_kt: 8.0
+    broad_kt: 8.4
